@@ -51,6 +51,3 @@ A full-stack appointment booking platform that combines a Flutter mobile fronten
 - The frontend and backend were previously maintained in separate repositories and are now grouped here as one project.
 - Backend and frontend still keep their own local README files for component-specific details.
 
-## Resume Summary
-
-A full-stack multi-service booking platform built with Flutter and Django, featuring authentication, provider discovery, booking workflows, reviews, notifications, and frontend-backend API integration.
